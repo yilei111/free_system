@@ -1,0 +1,16 @@
+services:
+  backend:
+    # 注意：这里指向实际目录名 fastapi-app
+    build: ./fastapi-app
+    container_name: hr-backend
+    restart: unless-stopped
+
+  frontend:
+    # 注意：这里指向实际目录名 vue
+    build: ./vue
+    container_name: hr-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

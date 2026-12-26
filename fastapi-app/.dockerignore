@@ -1,0 +1,7 @@
+# 这些不需要打进镜像，减小体积、避免泄露
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+.idea/
