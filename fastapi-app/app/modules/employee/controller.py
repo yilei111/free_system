@@ -15,12 +15,10 @@ async def add(data: EmployeeCreateSchema):
     await EmployeeService.add(data)
     return Result.success()
 
-
 @router.put("/update")
 async def update(data: EmployeeCreateSchema):
     await EmployeeService.update(data)
     return Result.success()
-
 
 @router.delete("/delete/{employee_id}")
 async def delete(employee_id: int):
