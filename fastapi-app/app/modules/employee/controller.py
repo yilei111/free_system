@@ -10,7 +10,6 @@ from app.modules.employee.service import EmployeeService
 
 router = APIRouter(prefix="/employee")
 
-
 @router.post("/add")
 async def add(data: EmployeeCreateSchema):
     await EmployeeService.add(data)
