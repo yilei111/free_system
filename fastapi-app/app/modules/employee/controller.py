@@ -15,6 +15,11 @@ async def add(data: EmployeeCreateSchema):
     await EmployeeService.add(data)
     return Result.success()
 
+@router.post("/add1")
+async def add1(data: EmployeeCreateSchema):
+    await EmployeeService.add(data)
+    return Result.success()
+
 @router.put("/update")
 async def update(data: EmployeeCreateSchema):
     await EmployeeService.update(data)
